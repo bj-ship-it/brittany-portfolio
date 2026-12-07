@@ -240,7 +240,7 @@ section { scroll-margin-top: 24px; }
   gap: 2.2rem 1.35rem;
 }
 .business__demo { display: flex; flex-direction: column; height: 100%; border-bottom: 1px solid var(--line); }
-.business__demo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--blue); }
+.business__demo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; background: var(--blue); }
 .business__card-copy { display: flex; flex: 1; flex-direction: column; align-items: start; padding: 1rem 0 1.2rem; }
 .business__category { color: var(--muted); font-size: .85rem; font-weight: 600; }
 .business__list h3 { color: var(--teal); font-size: clamp(1.45rem, 2.1vw, 1.9rem); margin: .25rem 0 .5rem; }
