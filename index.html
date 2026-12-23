@@ -5,10 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Brittany Alley — brands, communities, and digital projects. Explore Jibbly, Bitz Up, LCKY, Margin &amp; Muse, and small-business websites by B. Alley Web Design."
+      content="Brittany Alley — editorial, communications, published writing, brands, and digital projects. Explore Any Day in Planate, Natural Wonders, Jibbly, Bitz Up, LCKY, Margin &amp; Muse, and small-business websites."
     />
     <title>Brittany Alley — Selected Work</title>
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      #editorial-writing{scroll-margin-top:5rem}
+      .editorial-feature,.editorial-books{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);padding:clamp(1.4rem,3vw,2.5rem) 0;border-top:1px solid #c5d4d5}
+      .editorial-feature h3,.editorial-books h3,.editorial-more h3{font:normal clamp(1.8rem,3vw,2.7rem)/1.1 Georgia,serif;color:#064b59;margin:.45rem 0 .8rem}
+      .editorial-feature__copy p,.editorial-books__intro p,.editorial-more p{line-height:1.65;max-width:64ch}
+      .editorial-issues,.editorial-books__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:stretch}
+      .editorial-card{background:#d9e7e9;border:1px solid #c5d4d5;border-top:4px solid #82603c;border-radius:.5rem;padding:1.2rem;min-width:0}
+      .editorial-card h4{font:normal clamp(1.2rem,2vw,1.65rem)/1.15 Georgia,serif;color:#064b59;margin:.6rem 0}
+      .editorial-card p{line-height:1.5;margin:.5rem 0;color:#203d43}
+      .editorial-card .eyebrow{font-size:.72rem;letter-spacing:.09em}
+      .editorial-note{grid-column:1/-1;color:#52686c;font-size:.9rem;line-height:1.5;margin:0}
+      .editorial-book{background:#f8f7f2}
+      .editorial-book .text-link{display:inline-block;margin-top:.8rem}
+      .editorial-more{border-top:1px solid #c5d4d5;padding:1.5rem 0}
+      @media(max-width:740px){.editorial-feature,.editorial-books{grid-template-columns:1fr}.editorial-issues,.editorial-books__grid{gap:.75rem}}
+      @media(max-width:420px){.editorial-issues,.editorial-books__grid{grid-template-columns:1fr}}
+    </style>
+
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -19,6 +37,7 @@
         >
         <ul class="nav__links">
           <li><a href="#work">Work</a></li>
+          <li><a href="#editorial-writing">Writing</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a class="nav__contact" href="#connect">Let’s connect ↗</a></li>
@@ -46,6 +65,7 @@
               >Explore my work <span aria-hidden="true">↗</span></a
             >
             <a class="text-link" href="#small-business">See the small-business websites</a>
+            <a class="text-link" href="#editorial-writing">Explore my writing and editorial work</a>
           </div>
         </div>
       </section>
@@ -237,6 +257,38 @@
             <a class="text-link" href="mailto:brittanyalleywebdesign@gmail.com">Email B. Alley Web Design</a>
           </li>
         </ul>
+      </section>
+      <section id="editorial-writing" class="experience row" aria-labelledby="editorial-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EDITORIAL / PUBLISHING / STORYTELLING</p>
+            <h2 id="editorial-title">Editorial &amp; writing work<span>.</span></h2>
+          </div>
+          <p>CORPORATE EDITOR · PUBLISHED AUTHOR</p>
+        </div>
+        <div class="editorial-feature">
+          <div class="editorial-feature__copy">
+            <p class="eyebrow">2021–2025 / PLANATE MANAGEMENT GROUP</p>
+            <h3>Any Day in Planate</h3>
+            <p>I created and launched Planate's internal magazine, managing the editorial calendar, coordinating contributors and reviewers, editing copy, and helping take each issue from concept to publication. The magazine brought company news, employee stories, and complex technical topics together in one accessible quarterly publication.</p>
+            <ul class="skills" aria-label="Editorial responsibilities">
+              <li>Editorial strategy</li><li>Contributor coordination</li><li>Copy editing</li><li>Publication production</li>
+            </ul>
+          </div>
+          <div class="editorial-issues" aria-label="Selected magazine issues">
+            <article class="editorial-card"><p class="eyebrow">ISSUE 01 / JUL–SEP 2022</p><h4>Any Day in Planate</h4><p>Third quarter 2022 · Editor</p></article>
+            <article class="editorial-card"><p class="eyebrow">ISSUE 02 / OCT–DEC 2022</p><h4>Any Day in Planate</h4><p>Fourth quarter 2022 · Editor</p></article>
+            <p class="editorial-note">Full issue samples may be shared on request, subject to publication permission.</p>
+          </div>
+        </div>
+        <div class="editorial-books">
+          <div class="editorial-books__intro"><p class="eyebrow">PUBLISHED FICTION / B.J. HILL</p><h3>Natural Wonders</h3><p>My contemporary romance series explores human connection, resilience, and finding your way forward. Writing and independently publishing these novels has sharpened my command of voice, structure, and audience engagement.</p></div>
+          <div class="editorial-books__grid">
+            <article class="editorial-card editorial-book"><p class="eyebrow">BOOK 01</p><h4>Northern Lights</h4><p>Natural Wonders · Contemporary romance</p><a class="text-link" href="https://www.amazon.com/dp/B0CCVVR963" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a></article>
+            <article class="editorial-card editorial-book"><p class="eyebrow">BOOK 02</p><h4>Victoria Falls</h4><p>Natural Wonders · Contemporary romance</p><a class="text-link" href="https://www.amazon.com/dp/B0FJK62PJ5" target="_blank" rel="noopener noreferrer">View on Amazon ↗</a></article>
+          </div>
+        </div>
+        <div class="editorial-more"><h3>Additional writing samples</h3><p>My work also spans editorial articles, academic and professional manuscripts, newsletters, and brand communications. <a href="#connect" class="text-link">Get in touch for relevant samples ↗</a></p></div>
       </section>
       <section id="about" class="about" aria-labelledby="about-title">
         <div class="row about__content">
